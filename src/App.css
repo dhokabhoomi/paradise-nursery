@@ -102,6 +102,8 @@ body {
 
 /* Rest of your existing styles remain the same... */
 .hero {
+  display: flex;
+  justify-content: center;
   background: linear-gradient(rgba(45, 80, 22, 0.9), rgba(26, 47, 13, 0.9)),
     url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&h=600&fit=crop");
   background-size: cover;
@@ -127,7 +129,7 @@ body {
 
 .hero-content {
   max-width: 800px;
-  margin: 0 auto;
+  margin: auto;
 }
 
 .about-section {
@@ -138,7 +140,7 @@ body {
 
 .about-content {
   max-width: 900px;
-  margin: 0 auto;
+  margin: auto;
   text-align: left;
   font-size: 1.1rem;
   line-height: 1.8;
@@ -146,7 +148,7 @@ body {
 
 .about-content p {
   margin-bottom: 1.5rem;
-  color: #555;
+  color: #e0e0e0;
 }
 
 .products-section {
