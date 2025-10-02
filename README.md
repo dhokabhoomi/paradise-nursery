@@ -1,16 +1,68 @@
-# React + Vite
+# 🌿 Paradise Nursery - Plant E-Commerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive e-commerce website for air-purifying plants built with React + Vite.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-18.2.0-61DAFB?style=for-the-badge&logo=react)
+![Vite](https://img.shields.io/badge/Vite-4.5.0-646CFF?style=for-the-badge&logo=vite)
+![React Router](https://img.shields.io/badge/React_Router-6.20.1-CA4245?style=for-the-badge&logo=react-router)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+[View Live Demo]()
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 🛍️ E-Commerce Capabilities
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Product Catalog** - Beautiful plant listings with high-quality images
+- **Shopping Cart** - Full cart management with add/remove and quantity controls
+- **Persistent Storage** - Cart data saved in local storage
+- **Real-time Updates** - Dynamic cart badge and total calculations
+
+### 🎨 User Experience
+
+- **Responsive Design** - Flawless experience on all devices
+- **Modern UI/UX** - Clean, plant-themed interface
+- **Fast Performance** - Built with Vite for optimal speed
+- **Accessible** - WCAG compliant design patterns
+
+### 🌱 Plant-Specific Features
+
+- **Air Purifying Plants** - Curated collection for better indoor air quality
+- **Detailed Descriptions** - Comprehensive plant information and care tips
+- **Visual Catalog** - High-resolution plant images
+
+## 🛠️ Tech Stack
+
+**Frontend Framework**
+
+- React 18.2.0
+- Vite 4.5.0
+- React Router DOM 6.20.1
+
+**Styling & UI**
+
+- CSS3 with Flexbox/Grid
+- Custom component styling
+- Responsive design principles
+
+**State Management**
+
+- React Hooks (useState, useEffect)
+- Local Storage API
+- Component-level state management
+
+## 📦 Installation & Setup
+
+### Prerequisites
+
+- Node.js 16+
+- npm or yarn
+
+### Quick Start
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/paradise-nursery.git
+   cd paradise-nursery
+   ```
